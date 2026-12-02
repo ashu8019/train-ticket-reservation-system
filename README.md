@@ -78,3 +78,17 @@ This project is about the Train-Ticket-Reservation-System which is used to view 
 
 5. Open [http://localhost:8083/trainbook/](http://localhost:8083/trainbook/) and use the existing login, booking, search, history, and admin pages. To use a different HTTP port, set `SERVER_PORT` before startup.
 
+## Screenshots
+
+### User login
+![User login page](Screenshots/user-login-sidebar.png)
+
+### Login options
+![User, registration, and admin login options](Screenshots/login-options.png)
+
+### Running trains
+![Running trains list](Screenshots/running-trains.png)
+
+### Add trains
+![Admin add trains page](Screenshots/admin-add-trains.png)
+
