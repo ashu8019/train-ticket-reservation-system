@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>E-Trains</title>
+<link rel="stylesheet" href="UserHome_Css.css">
+</head>
+<body>
+	<header>
+		<h1 class="hd">National Ticket Booking Spot</h1>
+		<div class="home">
+			<p class="menu">
+				<a href="AdminHome.html">Home</a>
+			</p>
+		</div>
+		<div class="home">
+			<p class="menu">
+				<a href="adminviewtrainfwd">View Trains</a>
+			</p>
+		</div>
+		<div class="home">
+			<p class="menu">
+				<a href="adminsearchtrainfwd">Search By TrainNo</a>
+			</p>
+		</div>
+
+		<div class="home">
+			<p class="menu">
+				<a href="addtrainfwd">Add Train</a>
+			</p>
+		</div>
+		<div class="home">
+			<p class="menu">
+				<a href="cancletrainfwd">Delete Train </a>
+			</p>
+		</div>
+		<div class="home">
+			<p class="menu">
+				<a href="updatetrain">Update Train Details</a>
+			</p>
+		</div>
+		<div class="home">
+			<p class="menu">
+				<a href="adminlogout">Logout</a>
+			</p>
+		</div>
+	</header>
+	<div class='main'>
+		<p class='menu'> Add Trains </p>
+	</div>
+	<div class="tab">Train Number and Available must be whole numbers. Fare must be numeric; time is not entered here.</div>
+	<form class="tab" action="adminaddtrain" method="post">
+		<br /> Train Number:<input type="number" name="trainno" min="1" step="1" required><br />
+		<br /> Train Name: <input type="text" name="trainname" required><br />
+		<br /> From Station: <input type="text" name="fromstation" required><br />
+		<br /> To Station: <input type="text" name="tostation" required><br />
+		<br /> Available: <input type="number" name="available" min="0" step="1" required><br />
+		<br /> Fare (INR): <input type="number" name="fare" min="0" step="0.01" required><br />
+		<br /> <input type="submit" value=" ADD TRAIN ">
+	</form>
+	<br />
+</body>
+</html>

@@ -1,0 +1,24 @@
+package com.trainbook.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import java.io.IOException;
+
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+import com.trainbook.constants.UserRole;
+import com.trainbook.util.TrainUtil;
+
+@Controller
+@RequestMapping("/userhome")
+public class UserHomeController {
+	@GetMapping
+	public void doGet(HttpServletRequest req, HttpServletResponse res) throws IOException {
+		TrainUtil.validateUserAuthorization(req, UserRole.CUSTOMER);
+		res.sendRedirect(req.getContextPath() + "/UserHome.html");
+	}
+
+}
