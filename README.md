@@ -2,6 +2,16 @@
 
 Spring Boot and MySQL train reservation system with train search, seat availability, fare enquiries, ticket booking, and booking history.
 
+## Repository
+
+[View on GitHub](https://github.com/ashu8019/train-ticket-reservation-system)
+
+Clone with:
+
+```sh
+git clone https://github.com/ashu8019/train-ticket-reservation-system.git
+```
+
 ### About:
 This project is about the Train-Ticket-Reservation-System which is used to view Train Schedule, search trains, Seat availability, Train timings. We can also enquire about fare of different trains. We can get information about train between two stations. We can book seats online. This provides a safe and secure seat reservation system. 
 ### Online Train Information and Reservation
